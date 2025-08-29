@@ -1,25 +1,88 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<title>Minha Primeira Página na Nuvem!</title>
-<style>
-body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; text-align: center;
-margin-top: 50px; background-color: #f0f8ff; color: #333; }
-.container { padding: 20px; max-width: 600px; margin: auto; background: white;
-border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
-h1 { color: #0056b3; }
-b { color: green; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esportes em Destaque</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-<h1>🚀 Olá, Mundo da Nuvem! 🚀</h1>
-<p>Meu nome é <b>[lost]</b> e este site está hospedado de
-graça no GitHub Pages.</p>
-<p>Isso é um exemplo de <b>PaaS (Plataforma como Serviço)</b>. Eu não precisei
-configurar um servidor, apenas forneci o código e o GitHub publicou para mim!</p>
-</div>
+  <header>
+    <h1>Esportes em Destaque</h1>
+    <nav>
+      <ul>
+        <li><a href="#futebol">Futebol</a></li>
+        <li><a href="#basquete">Basquete</a></li>
+        <li><a href="#volei">Vôlei</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="futebol">
+      <h2>Futebol</h2>
+      <p>O futebol é o esporte mais popular do mundo, jogado por milhões em todos os continentes.</p>
+    </section>
+
+    <section id="basquete">
+      <h2>Basquete</h2>
+      <p>Basquete é um esporte dinâmico e emocionante, muito popular nos Estados Unidos e no Brasil.</p>
+    </section>
+
+    <section id="volei">
+      <h2>Vôlei</h2>
+      <p>O vôlei é um esporte coletivo praticado em quadras e praias, famoso por sua agilidade e tática.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Site de Esportes</p>
+  </footer>
 </body>
 </html>
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #0275d8;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
